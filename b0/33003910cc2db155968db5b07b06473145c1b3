@@ -1,0 +1,19 @@
+Casks/plum.rb
+  s_a27e1c72e289c4::t_8fea0a48a0b6b4 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b033003910cc2db155968db5b07b06473145c1b3",
+  "prompts": {},
+  "sessions": {
+    "s_a27e1c72e289c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a27e1c72e289c4",
+        "model": "unknown"
+      },
+      "human_author": "yeshyungseok <eric.nohhyungseok@gmail.com>"
+    }
+  }
+}
