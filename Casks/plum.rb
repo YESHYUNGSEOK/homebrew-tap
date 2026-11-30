@@ -1,6 +1,6 @@
 cask "plum" do
-  version "0.1.22"
-  sha256 "ecca863174dd38b4a6daf519155636dbfa0fd4859282838970884dd903854c42"
+  version "0.1.23"
+  sha256 "ac156c570274ac30a8b1dafab174b2835dba147bb702d5eb7f658ba8cb2151f9"
 
   url "https://github.com/YESHYUNGSEOK/plum/releases/download/v#{version}/Plum-#{version}-arm64.zip"
   name "Plum"
